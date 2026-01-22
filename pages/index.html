@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloudflare AI Chat</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">
+          <span class="dot"></span>
+          <div>
+            <div class="title">Cloudflare AI</div>
+            <div class="subtitle">Llama 3.3 · Workers AI</div>
+          </div>
+        </div>
+        <button id="new-session">New session</button>
+      </header>
+
+      <main>
+        <section class="chat">
+          <div id="log" class="messages" aria-live="polite"></div>
+          <div class="composer">
+            <textarea id="input" rows="2" placeholder="Ask anything about your app, data, or ideas..."></textarea>
+            <div class="actions">
+              <button id="voice-btn" aria-label="Toggle voice input">🎤</button>
+              <button id="send">Send</button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="sidebar">
+          <h2>Memory</h2>
+          <div id="memory" class="panel"></div>
+
+          <h2>Workflow</h2>
+          <div id="workflow" class="panel"></div>
+
+          <h2>Voice</h2>
+          <p class="hint">Use your mic to dictate a prompt. Replies can be read aloud.</p>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

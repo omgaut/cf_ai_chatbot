@@ -1,0 +1,23 @@
+name = "cf-ai-app"
+main = "src/worker.ts"
+compatibility_date = "2024-11-06"
+usage_model = "bundled"
+
+[ai]
+binding = "AI"
+
+[durable_objects]
+bindings = [
+  { name = "CHAT_SESSION", class_name = "ChatSession" }
+]
+
+[[kv_namespaces]]
+binding = "SESSION_INDEX"
+id = "dummy-kv-id"
+
+[vars]
+DEFAULT_MODEL = "@cf/meta/llama-3.3-8b-instruct"
+SYSTEM_PROMPT = "You are a concise, helpful AI that answers clearly. Keep replies short unless asked for detail."
+
+[observability]
+enabled = true
